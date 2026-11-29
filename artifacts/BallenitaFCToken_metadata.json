@@ -275,6 +275,13 @@
 			},
 			{
 				"inputs": [],
+				"name": "comprarTokens",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
 				"name": "decimals",
 				"outputs": [
 					{
@@ -369,7 +376,27 @@
 			},
 			{
 				"inputs": [],
+				"name": "precioToken",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
 				"name": "renounceOwnership",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "retirar",
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
@@ -665,11 +692,11 @@
 			]
 		},
 		"contracts/22_BallenitaFCToken.sol": {
-			"keccak256": "0x2904487e3302b08da9b4838dbdd8b27662aee94d86af704c64a43dd759edf054",
+			"keccak256": "0xfb72330a2af9075d97794aa08f65a2d9213e9fb699550d5c955f69a67ded3bdc",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://b30dbf08111eafa516ec121f2d45dfa90ec0ac1cfe4643c1b77b14ee51cd0152",
-				"dweb:/ipfs/QmSuSJkHhLqtcRjFsxzWgd9UWHzM84yFQ1DeQBqLfXmkRb"
+				"bzz-raw://2aa708a3a5df36ce168f68de60f7d8cb86446d8719c0602132352a13b646a010",
+				"dweb:/ipfs/QmczM6MQbkCBymdtJJ43MdCsaVL2dpcR4fMhUhmsv54drs"
 			]
 		}
 	},
